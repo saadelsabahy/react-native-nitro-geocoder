@@ -1,6 +1,6 @@
 {
   "name": "react-native-nitro-geocoder",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "High-performance native geocoding for React Native using Nitro Modules JSI",
   "main": "lib/index",
   "module": "lib/index",
@@ -86,7 +86,7 @@
     "husky": "^9.1.7",
     "jest": "^30.2.0",
     "lint-staged": "^16.2.7",
-    "nitrogen": "^0.31.10",
+    "nitrogen": "0.35.4",
     "prettier": "^3.7.4",
     "react": "^19.2.1",
     "ts-jest": "^29.4.6",
